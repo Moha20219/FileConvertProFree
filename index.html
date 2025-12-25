@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free file conversion service.  Convert between 100+ file formats securely and instantly.">
+    <title>FileConvert Pro | Advanced File Conversion Services</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2? family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare. com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        . gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow:  0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .drag-active {
+            border-color: #667eea ! important;
+            background-color: rgba(102, 126, 234, 0.1) !important;
+        }
+        
+        .progress-bar {
+            transition: width 0.5s ease;
+        }
+        
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.2) rotate(5deg);
+        }
+
+        . conv-type-btn. active {
+            background:  linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .faq-answer {
+            max-height: 500px;
+            overflow:  hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-answer.hidden {
+            max-height: 0;
+            padding: 0 !important;
+        }
+
+        @media (max-width: 768px) {
+            .grid-responsive {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-effect shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 gradient-bg rounded-xl flex items-center justify-center">
+                        <i class="fas fa-file-export text-white text-xl"></i>
+                    </div>
+                    <span class="text-xl font-bold gradient-text">FileConvert Pro</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-600 font-medium transition">Home</a>
+                    <a href="#services" class="text-gray-700 hover:text-purple-600 font-medium transition">Services</a>
+                    <a href="#converter" class="text-gray-700 hover:text-purple-600 font-medium transition">Convert</a>
+                    <a href="#features" class="text-gray-700 hover:text-purple-600 font-medium transition">Features</a>
+                    <a href="#faq" class="text-gray-700 hover:text-purple-600 font-medium transition">FAQ</a>
+                </div>
+                <button class="gradient-bg text-white px-6 py-2 rounded-full font-medium hover:opacity-90 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg: px-8 py-20 w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
+                        Convert Your Files
+                        <span class="block text-yellow-300">100% Free</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-purple-100 mb-8 leading-relaxed">
+                        The most powerful file conversion platform with support for 100+ formats.  
+                        Fast, secure, and completely free.  No registration required! 
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#converter" class="bg-white text-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-300 hover:text-purple-700 transition shadow-lg inline-flex items-center gap-2">
+                            <i class="fas fa-rocket"></i>
+                            Start Converting
+                        </a>
+                        <a href="#services" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-purple-600 transition inline-flex items-center gap-2">
+                            <i class="fas fa-info-circle"></i>
+                            Discover Services
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-8 mt-12 flex-wrap">
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold">+1M</div>
+                            <div class="text-purple-200 text-sm">Files Converted</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold">100+</div>
+                            <div class="text-purple-200 text-sm">Formats Supported</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold">50K+</div>
+                            <div class="text-purple-200 text-sm">Happy Users</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative float-animation hidden md:block">
+                    <div class="bg-white/20 backdrop-blur-lg rounded-3xl p-8 shadow-2xl">
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover:shadow-xl transition">
+                                <i class="fas fa-file-pdf text-4xl text-red-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">PDF</div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover:shadow-xl transition">
+                                <i class="fas fa-file-word text-4xl text-blue-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">Word</div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover:shadow-xl transition">
+                                <i class="fas fa-file-excel text-4xl text-green-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">Excel</div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover: shadow-xl transition">
+                                <i class="fas fa-file-image text-4xl text-purple-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">Images</div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover:shadow-xl transition">
+                                <i class="fas fa-file-video text-4xl text-orange-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">Video</div>
+                            </div>
+                            <div class="bg-white rounded-2xl p-4 text-center shadow-lg hover:shadow-xl transition">
+                                <i class="fas fa-file-audio text-4xl text-pink-500 mb-2"></i>
+                                <div class="text-sm font-medium text-gray-700">Audio</div>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex items-center justify-center">
+                            <i class="fas fa-arrows-rotate text-white text-4xl pulse-animation"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Our Services</h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">A comprehensive set of advanced conversion tools for all your file conversion needs</p>
+            </div>
+            
+            <div class="grid md: grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1: PDF -->
+                <div class="service-card bg-gradient-to-br from-red-50 to-red-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-red-200 hover:border-red-400">
+                    <div class="service-icon w-16 h-16 bg-red-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-pdf text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">PDF Conversion</h3>
+                    <p class="text-gray-600 mb-4">Convert to and from PDF with high quality.  Merge, split, compress, and protect PDF files.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>PDF to Word</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>PDF to Excel</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>PDF to Images</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2: Images -->
+                <div class="service-card bg-gradient-to-br from-blue-50 to-blue-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-blue-200 hover:border-blue-400">
+                    <div class="service-icon w-16 h-16 bg-blue-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-image text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Image Conversion</h3>
+                    <p class="text-gray-600 mb-4">Convert images between all formats with smart compression and resize options.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>JPG, PNG, WebP</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>SVG, GIF, BMP</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Image Compression</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3: Video -->
+                <div class="service-card bg-gradient-to-br from-purple-50 to-purple-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-purple-200 hover:border-purple-400">
+                    <div class="service-icon w-16 h-16 bg-purple-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-video text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Video Conversion</h3>
+                    <p class="text-gray-600 mb-4">Convert videos in high quality with advanced compression options. </p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>MP4, AVI, MKV</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>WebM, MOV, WMV</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Resolution Adjustment</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 4: Audio -->
+                <div class="service-card bg-gradient-to-br from-green-50 to-green-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-green-200 hover:border-green-400">
+                    <div class="service-icon w-16 h-16 bg-green-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-music text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Audio Conversion</h3>
+                    <p class="text-gray-600 mb-4">Convert audio files while maintaining high quality standards.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>MP3, WAV, AAC</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>FLAC, OGG, WMA</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Extract Audio</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 5: Compression -->
+                <div class="service-card bg-gradient-to-br from-orange-50 to-orange-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-orange-200 hover:border-orange-400">
+                    <div class="service-icon w-16 h-16 bg-orange-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-archive text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">File Compression</h3>
+                    <p class="text-gray-600 mb-4">Compress and decompress files in various popular formats.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>ZIP, RAR, 7Z</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>TAR, GZ, BZ2</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Password Protection</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 6: Advanced Tools -->
+                <div class="service-card bg-gradient-to-br from-pink-50 to-pink-100 rounded-3xl p-8 card-hover transition-all duration-300 cursor-pointer border border-pink-200 hover:border-pink-400">
+                    <div class="service-icon w-16 h-16 bg-pink-500 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Advanced Tools</h3>
+                    <p class="text-gray-600 mb-4">Professional tools for developers and designers.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>JSON, XML, YAML</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Base64, Hash</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>QR Code Generator</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Converter Section -->
+    <section id="converter" class="py-20 bg-gradient-to-br from-gray-50 to-purple-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg: px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Convert Your Files Now</h2>
+                <p class="text-gray-600 text-lg md:text-xl">Drag and drop your files or click to select</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-2xl p-8">
+                <!-- Conversion Type Selector -->
+                <div class="flex flex-wrap justify-center gap-3 md:gap-4 mb-8">
+                    <button onclick="setConversionType('pdf')" class="conv-type-btn active px-6 py-3 rounded-full font-medium transition-all" data-type="pdf">
+                        <i class="fas fa-file-pdf mr-2"></i>PDF
+                    </button>
+                    <button onclick="setConversionType('image')" class="conv-type-btn px-6 py-3 rounded-full font-medium transition-all" data-type="image">
+                        <i class="fas fa-image mr-2"></i>Images
+                    </button>
+                    <button onclick="setConversionType('video')" class="conv-type-btn px-6 py-3 rounded-full font-medium transition-all" data-type="video">
+                        <i class="fas fa-video mr-2"></i>Video
+                    </button>
+                    <button onclick="setConversionType('audio')" class="conv-type-btn px-6 py-3 rounded-full font-medium transition-all" data-type="audio">
+                        <i class="fas fa-music mr-2"></i>Audio
+                    </button>
+                </div>
+
+                <!-- Drop Zone -->
+                <div id="dropZone" class="border-3 border-dashed border-gray-300 rounded-2xl p-12 text-center cursor-pointer hover:border-purple-400 transition-all bg-gray-50">
+                    <div id="uploadContent">
+                        <i class="fas fa-cloud-upload-alt text-6xl text-purple-400 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-700 mb-2">Drag files here</h3>
+                        <p class="text-gray-500 mb-4">or click to select files</p>
+                        <p class="text-sm text-gray-400">Maximum file size: 100 MB</p>
+                    </div>
+                    <input type="file" id="fileInput" class="hidden" multiple accept="*/*" aria-label="File input">
+                </div>
+
+                <!-- File List -->
+                <div id="fileList" class="mt-6 space-y-3 hidden">
+                    <!-- Files will be added here dynamically -->
+                </div>
+
+                <!-- Conversion Options -->
+                <div id="conversionOptions" class="mt-6 hidden">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 p-4 bg-gray-50 rounded-xl">
+                        <div class="flex flex-col md:flex-row md:items-center gap-4 w-full md:w-auto">
+                            <label for="outputFormat" class="text-gray-600 font-medium">Convert to:</label>
+                            <select id="outputFormat" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-transparent flex-grow md:flex-grow-0">
+                                <!-- Options will be populated based on conversion type -->
+                            </select>
+                        </div>
+                        <button onclick="startConversion()" class="gradient-bg text-white px-8 py-3 rounded-full font-bold hover:opacity-90 transition w-full md:w-auto">
+                            <i class="fas fa-magic mr-2"></i>
+                            Start Conversion
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Progress Section -->
+                <div id="progressSection" class="mt-6 hidden">
+                    <div class="bg-gray-50 rounded-xl p-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="font-medium text-gray-700">Converting...</span>
+                            <span id="progressPercent" class="font-bold text-purple-600">0%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div id="progressBar" class="progress-bar gradient-bg h-3 rounded-full" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Download Section -->
+                <div id="downloadSection" class="mt-6 hidden">
+                    <div class="bg-green-50 border border-green-200 rounded-xl p-6 text-center">
+                        <i class="fas fa-check-circle text-5xl text-green-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Conversion Complete!</h3>
+                        <p class="text-gray-600 mb-4">Your files are ready to download</p>
+                        <button onclick="downloadFiles()" class="bg-green-500 text-white px-8 py-3 rounded-full font-bold hover:bg-green-600 transition inline-flex items-center gap-2">
+                            <i class="fas fa-download"></i>
+                            Download Files
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg: px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Why Choose Us?</h2>
+                <p class="text-gray-600 text-lg md:text-xl max-w-2xl mx-auto">We provide the best file conversion experience</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 hover:shadow-lg rounded-xl transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bolt text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Lightning Fast</h3>
+                    <p class="text-gray-600">Ultra-fast conversion using cutting-edge cloud technology</p>
+                </div>
+                <div class="text-center p-6 hover:shadow-lg rounded-xl transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Secure & Protected</h3>
+                    <p class="text-gray-600">SSL encryption and automatic file deletion after 1 hour</p>
+                </div>
+                <div class="text-center p-6 hover:shadow-lg rounded-xl transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-infinity text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Unlimited</h3>
+                    <p class="text-gray-600">Convert unlimited files for free, no restrictions</p>
+                </div>
+                <div class="text-center p-6 hover:shadow-lg rounded-xl transition">
+                    <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gem text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">High Quality</h3>
+                    <p class="text-gray-600">Maintain the highest possible quality for your files</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-gradient-to-br from-purple-50 to-pink-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg: px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Frequently Asked Questions</h2>
+                <p class="text-gray-600 text-lg md:text-xl">Answers to common questions</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="faq-item bg-white rounded-2xl shadow-md overflow-hidden">
+                    <button onclick="toggleFaq(event)" class="w-full p-6 text-left flex items-center justify-between hover: bg-gray-50 transition focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <span class="font-bold text-gray-800">Is the service really free?</span>
+                        <i class="fas fa-chevron-down text-purple-500 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600">
+                        Yes!  All our services are 100% free with no hidden fees. We believe that basic file conversion tools should be accessible to everyone.
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-md overflow-hidden">
+                    <button onclick="toggleFaq(event)" class="w-full p-6 text-left flex items-center justify-between hover:bg-gray-50 transition focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <span class="font-bold text-gray-800">Are my files safe? </span>
+                        <i class="fas fa-chevron-down text-purple-500 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600">
+                        Your privacy is our priority. All files are automatically deleted after 1 hour, and we use SSL encryption to protect your data during transfer.
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-md overflow-hidden">
+                    <button onclick="toggleFaq(event)" class="w-full p-6 text-left flex items-center justify-between hover:bg-gray-50 transition focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <span class="font-bold text-gray-800">What is the maximum file size? </span>
+                        <i class="fas fa-chevron-down text-purple-500 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600">
+                        You can upload files up to 100 MB for free. For larger files, please contact us for special options.
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-md overflow-hidden">
+                    <button onclick="toggleFaq(event)" class="w-full p-6 text-left flex items-center justify-between hover:bg-gray-50 transition focus:outline-none focus:ring-2 focus:ring-purple-500">
+                        <span class="font-bold text-gray-800">Which file formats are supported?</span>
+                        <i class="fas fa-chevron-down text-purple-500 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600">
+                        We support 100+ formats including:  PDF, Word, Excel, Images (JPG, PNG, WebP, SVG), Video (MP4, AVI, MKV), Audio (MP3, WAV, AAC), and many more!
+                    </div>
+                </div>
+
+                <div class="faq-item bg-white rounded-2xl shadow-md overflow-hidden">
+                    <button onclick="toggleFaq(event)" class="w-full p-6 text-left flex items-center justify-between hover:bg-gray-50 transition focus: outline-none focus:ring-2 focus:ring-purple-500">
+                        <span class="font-bold text-gray-800">Do I need to create an account?</span>
+                        <i class="fas fa-chevron-down text-purple-500 transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden px-6 pb-6 text-gray-600">
+                        No account needed! You can start converting files immediately without registration or login.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg: px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center">
+                            <i class="fas fa-file-export text-purple-600 text-xl"></i>
+                        </div>
+                        <span class="text-xl font-bold">FileConvert Pro</span>
+                    </div>
+                    <p class="text-purple-200">The best online file conversion platform.  Fast, secure, and completely free! </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Services</h4>
+                    <ul class="space-y-2 text-purple-200">
+                        <li><a href="#services" class="hover:text-white transition">PDF Conversion</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Image Conversion</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Video Conversion</a></li>
+                        <li><a href="#services" class="hover: text-white transition">Audio Conversion</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Resources</h4>
+                    <ul class="space-y-2 text-purple-200">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Follow Us</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/20 pt-8 text-center text-purple-200">
+                <p>&copy; 2024 FileConvert Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Conversion type options
+        const formatOptions = {
+            pdf: ['Word (DOCX)', 'Excel (XLSX)', 'PowerPoint (PPTX)', 'JPG', 'PNG', 'Text (TXT)'],
+            image: ['JPG', 'PNG', 'WebP', 'GIF', 'SVG', 'PDF', 'ICO', 'BMP'],
+            video: ['MP4', 'AVI', 'MKV', 'WebM', 'MOV', 'WMV', 'GIF'],
+            audio: ['MP3', 'WAV', 'AAC', 'FLAC', 'OGG', 'WMA', 'M4A']
+        };
+
+        let currentType = 'pdf';
+        let uploadedFiles = [];
+
+        // Set conversion type
+        function setConversionType(type) {
+            currentType = type;
+            document. querySelectorAll('. conv-type-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            const activeBtn = document.querySelector(`[data-type="${type}"]`);
+            activeBtn.classList.add('active');
+            
+            // Update format options
+            updateFormatOptions();
+        }
+
+        function updateFormatOptions() {
+            const select = document.getElementById('outputFormat');
+            select.innerHTML = '';
+            formatOptions[currentType].forEach(format => {
+                const option = document.createElement('option');
+                option.value = format;
+                option.textContent = format;
+                select.appendChild(option);
+            });
+        }
+
+        // Initialize
+        setConversionType('pdf');
+
+        // Drop zone functionality
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+
+        dropZone.addEventListener('click', () => fileInput.click());
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('drag-active');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('drag-active');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('drag-active');
+            handleFiles(e.dataTransfer. files);
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            handleFiles(e.target.files);
+        });
+
+        function handleFiles(files) {
+            uploadedFiles = Array.from(files);
+            displayFiles();
+        }
+
+        function displayFiles() {
+            const fileList = document. getElementById('fileList');
+            const conversionOptions = document.getElementById('conversionOptions');
+            
+            if (uploadedFiles.length > 0) {
+                fileList.classList.remove('hidden');
+                conversionOptions.classList.remove('hidden');
+                
+                fileList.innerHTML = uploadedFiles. map((file, index) => `
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition">
+                        <div class="flex items-center gap-3 flex-grow">
+                            <div class="w-10 h-10 gradient-bg rounded-lg flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-file text-white"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="font-medium text-gray-800 truncate">${file.name}</div>
+                                <div class="text-sm text-gray-500">${formatFileSize(file.size)}</div>
+                            </div>
+                        </div>
+                        <button onclick="removeFile(${index})" class="text-red-500 hover:text-red-700 transition flex-shrink-0 ml-2" aria-label="Remove file">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                `).join('');
+            } else {
+                fileList. classList.add('hidden');
+                conversionOptions.classList.add('hidden');
+            }
+        }
+
+        function removeFile(index) {
+            uploadedFiles.splice(index, 1);
+            displayFiles();
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+        }
+
+        function startConversion() {
+            if (uploadedFiles.length === 0) {
+                alert('Please select files to convert');
+                return;
+            }
+
+            const progressSection = document.getElementById('progressSection');
+            const downloadSection = document.getElementById('downloadSection');
+            const progressBar = document. getElementById('progressBar');
+            const progressPercent = document.getElementById('progressPercent');
+            
+            progressSection.classList.remove('hidden');
+            downloadSection.classList.add('hidden');
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 15;
+                if (progress >= 100) {
+                    progress = 100;
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        progressSection.classList.add('hidden');
+                        downloadSection.classList.remove('hidden');
+                    }, 500);
+                }
+                progressBar.style.width = progress + '%';
+                progressPercent.textContent = Math.round(progress) + '%';
+            }, 300);
+        }
+
+        function downloadFiles() {
+            alert('Download started! (This is a demo)');
+            uploadedFiles = [];
+            displayFiles();
+            document.getElementById('downloadSection').classList.add('hidden');
+        }
+
+        // FAQ Toggle
+        function toggleFaq(event) {
+            const button = event.currentTarget;
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Initialize button styles
+        document.querySelectorAll('.conv-type-btn:not(.active)').forEach(btn => {
+            btn.classList.add('bg-gray-100', 'text-gray-700');
+        });
+    </script>
+</body>
+</html>
